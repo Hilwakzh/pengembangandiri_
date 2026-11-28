@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cerita Hilwa Kazhimah Khairunnisa tentang perjalanan belajar, bertumbuh, dan menemukan semangat di dunia Teknik Informatika.">
+  <title>Pelan-Pelan Menjadi Bisa — Catatan Perjalanan Hilwa</title>
+  <style>
+    :root{
+      --cream:#fbf7ec;--paper:#fffdf7;--ink:#332b1d;--muted:#766b57;
+      --gold:#c18b22;--gold2:#e3bd62;--pale:#f5eacb;--line:#eadfc5;
+      --shadow:0 18px 55px rgba(92,68,20,.09)
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.8}
+    a{color:inherit;text-decoration:none}
+    .progress{position:fixed;z-index:20;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+    .nav{max-width:1160px;margin:auto;padding:22px 28px;display:flex;justify-content:space-between;align-items:center}
+    .brand{font-weight:850;letter-spacing:-.5px;font-size:1.05rem}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--gold)}
+    .hero{max-width:1160px;margin:30px auto 0;padding:65px 28px 80px;display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center;position:relative}
+    .kicker{display:inline-flex;align-items:center;gap:9px;color:#916817;text-transform:uppercase;letter-spacing:2.1px;font-size:.72rem;font-weight:800}
+    .kicker:before{content:"";width:27px;height:1px;background:var(--gold)}
+    h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(3.2rem,7vw,6.4rem);line-height:.99;letter-spacing:-3px;margin:22px 0 24px;max-width:730px}
+    h1 em{font-style:italic;color:var(--gold)}
+    .intro{max-width:630px;color:var(--muted);font-size:1.08rem}
+    .hero-meta{display:flex;gap:12px;align-items:center;margin-top:28px;color:#887b63;font-size:.86rem}
+    .tiny-dot{width:7px;height:7px;background:var(--gold);border-radius:50%}
+    .hero-art{min-height:365px;position:relative;display:grid;place-items:center}
+    .sun{width:275px;height:275px;border-radius:50%;background:linear-gradient(145deg,#f4dfaa,#e9c66f);position:absolute;right:10%;top:5%;box-shadow:0 0 0 22px rgba(227,189,98,.10),0 0 0 48px rgba(227,189,98,.07)}
+    .code-card{position:relative;width:min(100%,330px);padding:25px 25px 28px;background:#fffdf8;border:1px solid #eee1c4;border-radius:18px;box-shadow:var(--shadow);transform:rotate(-4deg)}
+    .dots{display:flex;gap:6px;margin-bottom:24px}.dots i{width:7px;height:7px;border-radius:50%;background:#e7c979}
+    .code-line{font: .83rem/2.05 ui-monospace,SFMono-Regular,Consolas,monospace;color:#71644c;white-space:nowrap}
+    .code-line b{color:#a87719;font-weight:700}.code-line span{color:#9a927f}
+    .note{position:absolute;bottom:15px;right:0;background:#fffdf7;border:1px solid var(--line);border-radius:12px;padding:13px 17px;box-shadow:var(--shadow);font-family:Georgia,serif;font-style:italic;color:#82621e;transform:rotate(3deg)}
+    .profile{max-width:1104px;margin:-8px auto 65px;padding:21px 25px;background:var(--paper);border:1px solid var(--line);border-radius:15px;display:flex;gap:30px;flex-wrap:wrap;box-shadow:0 8px 30px rgba(92,68,20,.04)}
+    .profile div{display:flex;flex-direction:column;gap:2px}.profile small{font-size:.67rem;text-transform:uppercase;letter-spacing:1.4px;color:#9a8968;font-weight:800}.profile strong{font-size:.92rem;color:#514329}
+    .content{max-width:1104px;margin:auto;padding:0 28px 90px}
+    .section-heading{margin:0 0 25px}.section-heading small{color:var(--gold);font-size:.72rem;text-transform:uppercase;letter-spacing:2px;font-weight:800}.section-heading h2{font:500 clamp(2rem,4vw,3rem)/1.15 Georgia,serif;margin:8px 0 0;letter-spacing:-1px}
+    .grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:30px;align-items:start}
+    article,.sidebox{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 30px rgba(92,68,20,.035)}
+    article{padding:clamp(25px,5vw,52px)}
+    article section{margin-bottom:39px}article section:last-child{margin-bottom:0}
+    article h3{font:500 1.65rem/1.25 Georgia,serif;margin:0 0 13px;color:#43371f}
+    article p{margin:0 0 15px;color:#665b47;font-size:.97rem}
+    .accent{color:#a87617;font-weight:700}
+    .pullquote{margin:30px 0;padding:23px 25px;background:#f8f0dc;border-left:3px solid var(--gold);border-radius:0 13px 13px 0;font:italic 1.22rem/1.55 Georgia,serif;color:#6c511b}
+    .sidebar{display:grid;gap:17px;position:sticky;top:20px}
+    .sidebox{padding:22px}.sidebox h4{margin:0 0 14px;font-size:.95rem}
+    .timeline{display:grid;gap:15px}.milestone{display:grid;grid-template-columns:13px 1fr;gap:11px}.milestone i{width:9px;height:9px;margin-top:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #f5ebd2}.milestone strong{display:block;font-size:.87rem}.milestone span{display:block;color:var(--muted);font-size:.8rem;line-height:1.55}
+    .tags{display:flex;flex-wrap:wrap;gap:7px}.tag{padding:6px 10px;border-radius:30px;background:#f6edda;color:#80601d;font-size:.77rem}
+    .sidebox p{margin:0;color:var(--muted);font-size:.87rem}
+    .hope{margin-top:34px;padding:clamp(28px,5vw,48px);border-radius:20px;background:linear-gradient(130deg,#4b3c20,#79602b);color:#fff9e9;position:relative;overflow:hidden}
+    .hope:after{content:"✳";position:absolute;right:28px;top:-48px;font-size:190px;color:rgba(255,245,210,.08)}
+    .hope small{color:#f0d38d;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:.7rem}
+    .hope h2{font:500 clamp(2rem,4vw,3.3rem)/1.12 Georgia,serif;max-width:720px;margin:13px 0 17px}
+    .hope p{max-width:760px;color:#f1e7d0;margin:0 0 12px}
+    .signature{margin-top:24px;color:#f1d68f;font-family:Georgia,serif;font-style:italic}
+    footer{text-align:center;padding:28px 20px;border-top:1px solid var(--line);color:#91846b;font-size:.83rem}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:42px;gap:10px}.hero-art{min-height:300px}.sun{right:20%}.grid{grid-template-columns:1fr}.sidebar{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}.sidebox:last-child{grid-column:1/-1}}
+    @media(max-width:560px){.nav{align-items:flex-start;gap:13px;flex-direction:column}.navlinks{gap:17px}.hero{padding-left:22px;padding-right:22px}h1{letter-spacing:-2px}.profile{margin:0 18px 48px;gap:17px 25px}.content{padding-left:18px;padding-right:18px}.sidebar{grid-template-columns:1fr}.sidebox:last-child{grid-column:auto}.hero-art{min-height:275px}.sun{width:220px;height:220px}.code-card{width:285px}.note{right:2px}}
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="nav" id="beranda">
+    <a class="brand" href="#beranda">hilwa<span>.</span>journal</a>
+    <nav class="navlinks"><a href="#cerita">Cerita</a><a href="#perjalanan">Perjalanan</a><a href="#harapan">Harapan</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="kicker">A little story of learning & growing</div>
+      <h1>Pelan-pelan,<br>aku belajar<br><em>menjadi bisa.</em></h1>
+      <p class="intro">Catatan perjalanan seorang mahasiswa Teknik Informatika yang memulai semuanya dari rasa tidak tahu, bertemu banyak tantangan, lalu menemukan kesenangan dalam menciptakan sesuatu lewat teknologi.</p>
+      <div class="hero-meta"><span class="tiny-dot"></span> Sebuah cerita tentang proses, bukan tentang menjadi sempurna</div>
+    </div>
+    <div class="hero-art" aria-label="Ilustrasi kode dan proses belajar">
+      <div class="sun"></div>
+      <div class="code-card">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <div class="code-line"><span>// my learning journey</span></div>
+        <div class="code-line"><b>while</b> (still_learning) {</div>
+        <div class="code-line">&nbsp;&nbsp;try();</div>
+        <div class="code-line">&nbsp;&nbsp;learn_from_mistakes();</div>
+        <div class="code-line">&nbsp;&nbsp;keep_going();</div>
+        <div class="code-line">}</div>
+        <div class="code-line"><span>// one step at a time ✨</span></div>
+      </div>
+      <div class="note">progress, not perfection.</div>
+    </div>
+  </section>
+
+  <section class="profile" aria-label="Identitas mahasiswa">
+    <div><small>Nama</small><strong>Hilwa Kazhimah Khairunnisa</strong></div>
+    <div><small>NIM</small><strong>23552011399</strong></div>
+    <div><small>Kelas</small><strong>TIF K 23B</strong></div>
+    <div><small>Program Studi</small><strong>Teknik Informatika</strong></div>
+  </section>
+
+  <main class="content" id="cerita">
+    <div class="section-heading"><small>My story</small><h2>Dari bingung, mencoba,<br>hingga mulai menemukan arah.</h2></div>
+    <div class="grid">
+      <article>
+        <section>
+          <h3>Semua berawal dari tidak tahu apa-apa</h3>
+          <p>Ketika pertama kali masuk ke dunia perkuliahan Teknik Informatika, saya merasa banyak hal masih sangat asing. Saya belum benar-benar memahami bagaimana sebuah program dibuat, bagaimana komputer menjalankan perintah, atau bagaimana sebuah aplikasi bisa bekerja. Istilah-istilah pemrograman terdengar baru, dan terkadang membuat saya bertanya-tanya, apakah saya bisa mengikuti semua ini?</p>
+          <p>Saat itu, saya belum punya banyak bekal. Saya hanya tahu bahwa saya sedang memulai perjalanan baru, dan ternyata perjalanan tersebut akan mempertemukan saya dengan banyak hal yang sebelumnya tidak pernah saya bayangkan. Dari rasa bingung itulah proses belajar saya dimulai.</p>
+        </section>
+
+        <section>
+          <h3>Berkenalan dengan baris-baris kode</h3>
+          <p>Di semester awal, saya mulai mempelajari bahasa pemrograman <span class="accent">C++</span>. Saya diperkenalkan dengan dasar-dasar coding dan logika pemrograman. Awalnya, memahami alur program bukan hal yang mudah. Saya harus belajar membaca kode, memahami perintah, dan mencari tahu mengapa hasil yang muncul terkadang tidak sesuai dengan yang diharapkan.</p>
+          <p>Di semester berikutnya, materi semakin berkembang. Saya mulai mengenal <span class="accent">Java, JavaScript</span>, dan berbagai materi serta teknologi lainnya. Setiap bahasa punya karakteristik dan cara kerja yang berbeda. Dari situ saya mulai mengerti bahwa pemrograman bukan sekadar menghafal sintaks, tetapi juga belajar berpikir runtut, teliti, dan mencari solusi.</p>
+          <div class="pullquote">“Ternyata, belajar coding bukan tentang selalu tahu jawabannya. Kadang, belajar justru dimulai ketika kita berani mencari tahu.”</div>
+        </section>
+
+        <section>
+          <h3>Ada rasa senang saat sesuatu berhasil dibuat</h3>
+          <p>Dari semua hal yang dipelajari, bagian yang paling menarik bagi saya adalah membuat aplikasi, terutama aplikasi berbasis web atau proyek lain yang hasilnya bisa dipublikasikan melalui internet. Ada kepuasan tersendiri ketika melihat baris-baris kode yang awalnya terasa rumit berubah menjadi tampilan website yang bisa dibuka dan digunakan.</p>
+          <p>Saya suka proses membangun sesuatu dari awal: mencoba membuat tampilan, menyusun bagian-bagiannya, memperbaiki kesalahan, lalu melihat hasilnya perlahan terbentuk. Momen ketika sebuah proyek akhirnya berhasil dijalankan atau dipublikasikan terasa menyenangkan. Rasanya seperti mendapat bukti kecil bahwa apa yang saya pelajari ternyata bisa menjadi sesuatu yang nyata.</p>
+        </section>
+
+        <section>
+          <h3>Belajar lagi, bahkan setelah kelas selesai</h3>
+          <p>Saya menyadari bahwa penjelasan di kelas terkadang belum cukup untuk membuat saya benar-benar memahami suatu materi. Karena itu, saya berusaha belajar kembali di luar jam kuliah. Saya membaca ulang materi, mencoba contoh kode, mencari referensi, dan menggunakan ChatGPT sebagai salah satu alat bantu untuk memahami konsep yang masih membingungkan.</p>
+          <p>Ketika menemukan kode yang belum saya mengerti atau error yang sulit dipecahkan, saya bisa meminta penjelasan dengan cara yang lebih sederhana. Namun, saya juga belajar bahwa bantuan tersebut bukan pengganti proses belajar. Saya tetap perlu membaca, mencoba sendiri, dan memahami alasan di balik setiap solusi agar kemampuan saya benar-benar berkembang.</p>
+        </section>
+
+        <section>
+          <h3>Tidak selalu mudah, dan itu tidak apa-apa</h3>
+          <p>Sejujurnya, sampai sekarang saya masih sering merasa kesulitan ketika menghadapi persoalan coding. Ada saatnya saya membutuhkan waktu lama hanya untuk memahami instruksi, menentukan langkah penyelesaian, atau menemukan letak kesalahan dalam program. Terkadang saya merasa tertinggal ketika melihat orang lain bisa memahami sesuatu lebih cepat.</p>
+          <p>Namun, saya sedang belajar untuk tidak terlalu keras pada diri sendiri. Setiap orang punya proses dan kecepatan belajar masing-masing. Kesalahan bukan berarti saya tidak mampu. Error bukan akhir dari segalanya. Justru dari sana saya bisa belajar untuk lebih teliti, lebih sabar, dan mencoba pendekatan yang berbeda.</p>
+        </section>
+
+        <section>
+          <h3>Masih banyak yang ingin saya pelajari</h3>
+          <p>Perjalanan saya di Teknik Informatika belum selesai. Masih banyak bahasa pemrograman, teknologi, dan hal baru yang ingin saya kenal. Saya ingin semakin memahami pengembangan web, meningkatkan kemampuan coding, dan memiliki keberanian untuk membuat lebih banyak proyek dari ide saya sendiri.</p>
+          <p>Saya juga ingin menjadi seseorang yang tidak hanya bisa mengikuti tutorial atau menyelesaikan tugas, tetapi benar-benar memahami apa yang sedang dibuat. Saya ingin suatu hari nanti bisa melihat sebuah ide, mengembangkannya menjadi aplikasi, lalu membagikan hasilnya agar bisa digunakan dan bermanfaat bagi orang lain.</p>
+        </section>
+      </article>
+
+      <aside class="sidebar" id="perjalanan">
+        <div class="sidebox">
+          <h4>Jejak perjalanan</h4>
+          <div class="timeline">
+            <div class="milestone"><i></i><div><strong>Mulai dari nol</strong><span>Mengenal dunia Teknik Informatika dan dasar pemrograman.</span></div></div>
+            <div class="milestone"><i></i><div><strong>C++</strong><span>Belajar logika, struktur, dan cara berpikir komputasional.</span></div></div>
+            <div class="milestone"><i></i><div><strong>Java & JavaScript</strong><span>Mengenal bahasa dan pendekatan pemrograman lainnya.</span></div></div>
+            <div class="milestone"><i></i><div><strong>Membuat proyek web</strong><span>Menemukan kesenangan saat kode berubah menjadi karya.</span></div></div>
+            <div class="milestone"><i></i><div><strong>Terus bertumbuh</strong><span>Belajar mandiri, bertanya, mencoba, dan memperbaiki.</span></div></div>
+          </div>
+        </div>
+        <div class="sidebox">
+          <h4>Hal yang sedang dipelajari</h4>
+          <div class="tags"><span class="tag">C++</span><span class="tag">Java</span><span class="tag">JavaScript</span><span class="tag">Web Development</span><span class="tag">Problem Solving</span><span class="tag">AI Assistant</span></div>
+        </div>
+        <div class="sidebox">
+          <h4>Pengingat untuk diri sendiri</h4>
+          <p>Tak harus langsung hebat. Cukup terus bergerak, memahami satu hal demi satu hal, dan tidak menyerah hanya karena hari ini terasa sulit.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="hope" id="harapan">
+      <small>A hope for the journey ahead</small>
+      <h2>Semoga aku bisa menyelesaikan semuanya dengan baik.</h2>
+      <p>Harapan saya sederhana, tetapi sangat berarti: semoga saya bisa menjalani setiap proses perkuliahan dengan sebaik-baiknya, menyelesaikan setiap tugas dan tanggung jawab, melewati masa-masa sulit, dan pada akhirnya menyelesaikan pendidikan ini dengan hasil yang baik.</p>
+      <p>Semoga saya tetap diberi semangat ketika lelah, kesabaran ketika belum paham, dan keberanian untuk mencoba lagi ketika gagal. Saya ingin menikmati setiap prosesnya, bukan hanya terburu-buru sampai ke tujuan. Saya tahu perjalanan ini mungkin tidak selalu mudah, tetapi saya berharap bisa terus melangkah, bertumbuh, dan membanggakan diri sendiri atas usaha yang sudah dilakukan.</p>
+      <p>Untuk diri saya di masa depan: terima kasih karena sudah bertahan sejauh ini. Jangan berhenti belajar. Semoga semua usaha hari ini menjadi bagian dari sesuatu yang indah di kemudian hari.</p>
+      <div class="signature">Dengan harapan dan semangat untuk terus bertumbuh, — Hilwa</div>
+    </section>
+  </main>
+
+  <footer>© 2026 · Hilwa's Learning Journal · Dibuat dengan proses, doa, dan secangkir harapan.</footer>
+  <script>
+    const bar = document.getElementById('progress');
+    window.addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + '%';
+    });
+  </script>
+</body>
+</html>
